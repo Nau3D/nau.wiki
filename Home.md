@@ -15,11 +15,11 @@ TOC
 The project tag encapsulates all the project's definitions, namely its assets and pipelines.
 
 <project name="Simple" width="512" height="512">
-	<assets>
-	</assets>
-	
-	<pipelines>
-		...
-	</pipelines>
+ 	<assets>
+ 		...
+ 	</assets> 	
+ 	<pipelines>
+ 		...
+ 	</pipelines>
 </project>
 
